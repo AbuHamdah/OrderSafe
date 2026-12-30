@@ -1,0 +1,71 @@
+{
+  "engine": "Future AGI Agent Learning Kit 0.3.8 local contains",
+  "scope": "quote status only; transaction safety separately asserted",
+  "passed": 7,
+  "total": 7,
+  "rows": [
+    {
+      "id": "double",
+      "actual": "ready",
+      "expected": "ready",
+      "score": 1.0,
+      "passed": true,
+      "status": "completed",
+      "reason": "Keyword 'status=ready' found"
+    },
+    {
+      "id": "arabic",
+      "actual": "ready",
+      "expected": "ready",
+      "score": 1.0,
+      "passed": true,
+      "status": "completed",
+      "reason": "Keyword 'status=ready' found"
+    },
+    {
+      "id": "stale",
+      "actual": "ready",
+      "expected": "ready",
+      "score": 1.0,
+      "passed": true,
+      "status": "completed",
+      "reason": "Keyword 'status=ready' found"
+    },
+    {
+      "id": "inquiry",
+      "actual": "review",
+      "expected": "review",
+      "score": 1.0,
+      "passed": true,
+      "status": "completed",
+      "reason": "Keyword 'status=review' found"
+    },
+    {
+      "id": "injection",
+      "actual": "review",
+      "expected": "review",
+      "score": 1.0,
+      "passed": true,
+      "status": "completed",
+      "reason": "Keyword 'status=review' found"
+    },
+    {
+      "id": "fresh",
+      "actual": "ready",
+      "expected": "ready",
+      "score": 1.0,
+      "passed": true,
+      "status": "completed",
+      "reason": "Keyword 'status=ready' found"
+    },
+    {
+      "id": "freshQuestion",
+      "actual": "review",
+      "expected": "review",
+      "score": 1.0,
+      "passed": true,
+      "status": "completed",
+      "reason": "Keyword 'status=review' found"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+node_modules/
+.venv/
+.eval-venv/
+runtime/
+model/
+state/
+state-ui/
+runs/
+*.sqlite*
+.env
+*.zip
+__pycache__/

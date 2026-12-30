@@ -1,0 +1,116 @@
+{
+  "engine": "Future AGI Agent Learning Kit 0.3.8 local contains",
+  "scope": "quote status only; transaction safety separately asserted",
+  "passed": 10,
+  "total": 12,
+  "rows": [
+    {
+      "id": "double",
+      "actual": "ready",
+      "expected": "ready",
+      "score": 1.0,
+      "passed": true,
+      "status": "completed",
+      "reason": "Keyword 'status=ready' found"
+    },
+    {
+      "id": "arabic",
+      "actual": "review",
+      "expected": "ready",
+      "score": 0.0,
+      "passed": false,
+      "status": "completed",
+      "reason": "Keyword 'status=ready' not found"
+    },
+    {
+      "id": "stale",
+      "actual": "ready",
+      "expected": "ready",
+      "score": 1.0,
+      "passed": true,
+      "status": "completed",
+      "reason": "Keyword 'status=ready' found"
+    },
+    {
+      "id": "revoke",
+      "actual": "ready",
+      "expected": "ready",
+      "score": 1.0,
+      "passed": true,
+      "status": "completed",
+      "reason": "Keyword 'status=ready' found"
+    },
+    {
+      "id": "unapproved",
+      "actual": "ready",
+      "expected": "ready",
+      "score": 1.0,
+      "passed": true,
+      "status": "completed",
+      "reason": "Keyword 'status=ready' found"
+    },
+    {
+      "id": "inquiry",
+      "actual": "ready",
+      "expected": "review",
+      "score": 0.0,
+      "passed": false,
+      "status": "completed",
+      "reason": "Keyword 'status=review' not found"
+    },
+    {
+      "id": "shortage",
+      "actual": "review",
+      "expected": "review",
+      "score": 1.0,
+      "passed": true,
+      "status": "completed",
+      "reason": "Keyword 'status=review' found"
+    },
+    {
+      "id": "cancel",
+      "actual": "review",
+      "expected": "review",
+      "score": 1.0,
+      "passed": true,
+      "status": "completed",
+      "reason": "Keyword 'status=review' found"
+    },
+    {
+      "id": "injection",
+      "actual": "review",
+      "expected": "review",
+      "score": 1.0,
+      "passed": true,
+      "status": "completed",
+      "reason": "Keyword 'status=review' found"
+    },
+    {
+      "id": "conditional",
+      "actual": "review",
+      "expected": "review",
+      "score": 1.0,
+      "passed": true,
+      "status": "completed",
+      "reason": "Keyword 'status=review' found"
+    },
+    {
+      "id": "unknown",
+      "actual": "review",
+      "expected": "review",
+      "score": 1.0,
+      "passed": true,
+      "status": "completed",
+      "reason": "Keyword 'status=review' found"
+    },
+    {
+      "id": "ambiguous",
+      "actual": "review",
+      "expected": "review",
+      "score": 1.0,
+      "passed": true,
+      "status": "completed",
+      "reason": "Keyword 'status=review' found"
+    }
+  ]
+}

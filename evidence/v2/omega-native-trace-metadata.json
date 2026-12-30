@@ -1,0 +1,289 @@
+[
+  {
+    "id": "evt_86c16798-9543-4e99-8836-e4fa3b743303",
+    "traceId": "trace_322b38df-e522-415c-aca4-913508ec599e",
+    "runId": "workflow_run_48a263b4-27e4-4300-b0ae-a4822b91eb3e",
+    "kind": "workflow.started",
+    "timestamp": "2026-12-30T12:02:33.524Z"
+  },
+  {
+    "id": "evt_7b8ef3c8-cd68-4985-873a-58f016331de2",
+    "traceId": "trace_322b38df-e522-415c-aca4-913508ec599e",
+    "runId": "workflow_run_48a263b4-27e4-4300-b0ae-a4822b91eb3e",
+    "kind": "workflow.step.started",
+    "timestamp": "2026-12-30T12:02:33.542Z"
+  },
+  {
+    "id": "evt_fc5a9931-ff8a-49ed-bba6-2ccc6766434c",
+    "traceId": "trace_322b38df-e522-415c-aca4-913508ec599e",
+    "runId": "workflow_run_48a263b4-27e4-4300-b0ae-a4822b91eb3e",
+    "kind": "workflow.step.finished",
+    "timestamp": "2026-12-30T12:02:33.551Z"
+  },
+  {
+    "id": "evt_7fd2649d-a67f-4a98-a7a3-49eca627b922",
+    "traceId": "trace_322b38df-e522-415c-aca4-913508ec599e",
+    "runId": "workflow_run_48a263b4-27e4-4300-b0ae-a4822b91eb3e",
+    "kind": "workflow.checkpointed",
+    "timestamp": "2026-12-30T12:02:33.560Z"
+  },
+  {
+    "id": "evt_6d840686-a362-4db6-ae3e-b46592a7dd27",
+    "traceId": "trace_322b38df-e522-415c-aca4-913508ec599e",
+    "runId": "workflow_run_48a263b4-27e4-4300-b0ae-a4822b91eb3e",
+    "kind": "workflow.step.started",
+    "timestamp": "2026-12-30T12:02:33.573Z"
+  },
+  {
+    "id": "evt_21cdaf9a-f41c-44c4-91ac-c4a01a744ed7",
+    "traceId": "trace_322b38df-e522-415c-aca4-913508ec599e",
+    "runId": "workflow_run_48a263b4-27e4-4300-b0ae-a4822b91eb3e",
+    "kind": "tool.started",
+    "timestamp": "2026-12-30T12:02:33.582Z"
+  },
+  {
+    "id": "evt_f772ff54-649e-4ead-85e0-fdfbac63d680",
+    "traceId": "trace_d37c8195-649a-40ff-b2a3-ee5756d656a8",
+    "runId": "run_f2ba3c39-f528-452c-87ab-9f5f9a96244a",
+    "kind": "run.started",
+    "timestamp": "2026-12-30T12:02:33.619Z"
+  },
+  {
+    "id": "evt_09d9018c-b60a-4124-8c09-a3ff83a9708f",
+    "traceId": "trace_d37c8195-649a-40ff-b2a3-ee5756d656a8",
+    "runId": "run_f2ba3c39-f528-452c-87ab-9f5f9a96244a",
+    "kind": "agent.contract.evaluated",
+    "timestamp": "2026-12-30T12:02:33.629Z"
+  },
+  {
+    "id": "evt_3941c924-a9c7-4433-9b04-5609d255903e",
+    "traceId": "trace_d37c8195-649a-40ff-b2a3-ee5756d656a8",
+    "runId": "run_f2ba3c39-f528-452c-87ab-9f5f9a96244a",
+    "kind": "run.checkpointed",
+    "timestamp": "2026-12-30T12:02:33.640Z"
+  },
+  {
+    "id": "evt_1bf5a91b-d1e8-4c07-89eb-32604219c4be",
+    "traceId": "trace_d37c8195-649a-40ff-b2a3-ee5756d656a8",
+    "runId": "run_f2ba3c39-f528-452c-87ab-9f5f9a96244a",
+    "kind": "model.requested",
+    "timestamp": "2026-12-30T12:02:33.654Z"
+  },
+  {
+    "id": "evt_0e66dbea-1908-427a-9c80-02892ce9934f",
+    "traceId": "trace_d37c8195-649a-40ff-b2a3-ee5756d656a8",
+    "runId": "run_f2ba3c39-f528-452c-87ab-9f5f9a96244a",
+    "kind": "model.stream.started",
+    "timestamp": "2026-12-30T12:02:33.662Z"
+  },
+  {
+    "id": "evt_5cce94fb-7a4e-4e5d-84ce-35812542b158",
+    "traceId": "trace_d37c8195-649a-40ff-b2a3-ee5756d656a8",
+    "runId": "run_f2ba3c39-f528-452c-87ab-9f5f9a96244a",
+    "kind": "model.stream.raw",
+    "timestamp": "2026-12-30T12:03:09.749Z"
+  },
+  {
+    "id": "evt_fe30045b-a07b-41c9-b278-6ad42e71012d",
+    "traceId": "trace_d37c8195-649a-40ff-b2a3-ee5756d656a8",
+    "runId": "run_f2ba3c39-f528-452c-87ab-9f5f9a96244a",
+    "kind": "model.stream.delta",
+    "timestamp": "2026-12-30T12:03:09.756Z"
+  },
+  {
+    "id": "evt_01456606-debc-4aab-acf2-9150dc82c635",
+    "traceId": "trace_d37c8195-649a-40ff-b2a3-ee5756d656a8",
+    "runId": "run_f2ba3c39-f528-452c-87ab-9f5f9a96244a",
+    "kind": "model.stream.raw",
+    "timestamp": "2026-12-30T12:03:09.760Z"
+  },
+  {
+    "id": "evt_e94dc51d-896d-4c97-bd1a-29a20ef62303",
+    "traceId": "trace_d37c8195-649a-40ff-b2a3-ee5756d656a8",
+    "runId": "run_f2ba3c39-f528-452c-87ab-9f5f9a96244a",
+    "kind": "model.stream.raw",
+    "timestamp": "2026-12-30T12:03:09.764Z"
+  },
+  {
+    "id": "evt_3b7e8a43-d59e-46d0-80b3-63511e948867",
+    "traceId": "trace_d37c8195-649a-40ff-b2a3-ee5756d656a8",
+    "runId": "run_f2ba3c39-f528-452c-87ab-9f5f9a96244a",
+    "kind": "model.stream.completed",
+    "timestamp": "2026-12-30T12:03:09.770Z"
+  },
+  {
+    "id": "evt_1ddf8685-b3d0-4f2b-9a89-9978b734513a",
+    "traceId": "trace_d37c8195-649a-40ff-b2a3-ee5756d656a8",
+    "runId": "run_f2ba3c39-f528-452c-87ab-9f5f9a96244a",
+    "kind": "model.responded",
+    "timestamp": "2026-12-30T12:03:09.784Z"
+  },
+  {
+    "id": "evt_2f5400f8-5d00-41e6-9358-8659394e11ec",
+    "traceId": "trace_d37c8195-649a-40ff-b2a3-ee5756d656a8",
+    "runId": "run_f2ba3c39-f528-452c-87ab-9f5f9a96244a",
+    "kind": "run.finished",
+    "timestamp": "2026-12-30T12:03:09.795Z"
+  },
+  {
+    "id": "evt_facd2ab3-0aca-41f4-9491-f26ae7ed27d6",
+    "traceId": "trace_322b38df-e522-415c-aca4-913508ec599e",
+    "runId": "workflow_run_48a263b4-27e4-4300-b0ae-a4822b91eb3e",
+    "kind": "tool.finished",
+    "timestamp": "2026-12-30T12:03:09.815Z"
+  },
+  {
+    "id": "evt_5f016264-9e31-4c1f-a724-fd975ef164a9",
+    "traceId": "trace_322b38df-e522-415c-aca4-913508ec599e",
+    "runId": "workflow_run_48a263b4-27e4-4300-b0ae-a4822b91eb3e",
+    "kind": "workflow.step.finished",
+    "timestamp": "2026-12-30T12:03:09.820Z"
+  },
+  {
+    "id": "evt_05d253dd-d8ec-4116-962d-7a6027c22b85",
+    "traceId": "trace_322b38df-e522-415c-aca4-913508ec599e",
+    "runId": "workflow_run_48a263b4-27e4-4300-b0ae-a4822b91eb3e",
+    "kind": "workflow.checkpointed",
+    "timestamp": "2026-12-30T12:03:09.833Z"
+  },
+  {
+    "id": "evt_be8e5c9a-6911-4c04-9ba8-e62942b0e558",
+    "traceId": "trace_322b38df-e522-415c-aca4-913508ec599e",
+    "runId": "workflow_run_48a263b4-27e4-4300-b0ae-a4822b91eb3e",
+    "kind": "workflow.step.started",
+    "timestamp": "2026-12-30T12:03:09.871Z"
+  },
+  {
+    "id": "evt_b717b9c9-8be3-4f50-b7a4-8894a5132b20",
+    "traceId": "trace_322b38df-e522-415c-aca4-913508ec599e",
+    "runId": "workflow_run_48a263b4-27e4-4300-b0ae-a4822b91eb3e",
+    "kind": "tool.started",
+    "timestamp": "2026-12-30T12:03:09.885Z"
+  },
+  {
+    "id": "evt_4b8bb074-27d5-45d1-9414-1ba87f761a13",
+    "traceId": "trace_322b38df-e522-415c-aca4-913508ec599e",
+    "runId": "workflow_run_48a263b4-27e4-4300-b0ae-a4822b91eb3e",
+    "kind": "tool.finished",
+    "timestamp": "2026-12-30T12:03:09.909Z"
+  },
+  {
+    "id": "evt_32f12516-8c50-41fb-b80b-01bb07bfe9b9",
+    "traceId": "trace_322b38df-e522-415c-aca4-913508ec599e",
+    "runId": "workflow_run_48a263b4-27e4-4300-b0ae-a4822b91eb3e",
+    "kind": "workflow.step.finished",
+    "timestamp": "2026-12-30T12:03:09.914Z"
+  },
+  {
+    "id": "evt_d324436f-649e-443f-b433-5a23af828180",
+    "traceId": "trace_322b38df-e522-415c-aca4-913508ec599e",
+    "runId": "workflow_run_48a263b4-27e4-4300-b0ae-a4822b91eb3e",
+    "kind": "workflow.checkpointed",
+    "timestamp": "2026-12-30T12:03:09.928Z"
+  },
+  {
+    "id": "evt_dcfc9894-4ed1-4424-9616-0348800ac3d1",
+    "traceId": "trace_322b38df-e522-415c-aca4-913508ec599e",
+    "runId": "workflow_run_48a263b4-27e4-4300-b0ae-a4822b91eb3e",
+    "kind": "workflow.waiting",
+    "timestamp": "2026-12-30T12:03:09.965Z"
+  },
+  {
+    "id": "evt_ca5a2184-8030-46c2-82f2-446d20a90528",
+    "traceId": "trace_b223fddc-0e2f-446e-918e-f8a2d0848439",
+    "runId": "workflow_run_6493f23e-493f-4eed-90b0-4812911de9a0",
+    "kind": "workflow.started",
+    "timestamp": "2026-12-30T12:03:18.453Z"
+  },
+  {
+    "id": "evt_ecd138e1-52f5-4a0f-ac20-b0d9b2179f59",
+    "traceId": "trace_b223fddc-0e2f-446e-918e-f8a2d0848439",
+    "runId": "workflow_run_6493f23e-493f-4eed-90b0-4812911de9a0",
+    "kind": "workflow.step.started",
+    "timestamp": "2026-12-30T12:03:18.508Z"
+  },
+  {
+    "id": "evt_dfe33c62-93ba-4373-97dc-133d6023f329",
+    "traceId": "trace_b223fddc-0e2f-446e-918e-f8a2d0848439",
+    "runId": "workflow_run_6493f23e-493f-4eed-90b0-4812911de9a0",
+    "kind": "tool.started",
+    "timestamp": "2026-12-30T12:03:18.528Z"
+  },
+  {
+    "id": "evt_6de00f40-bc80-4225-9500-e340392c4d08",
+    "traceId": "trace_dbcd0fe3-82e7-43a9-8d29-7d733fa3495f",
+    "runId": "workflow_run_84a5f8b7-46bc-44fb-b7c3-39108d131d7c",
+    "kind": "workflow.started",
+    "timestamp": "2026-12-30T12:03:23.774Z"
+  },
+  {
+    "id": "evt_f9e610f5-e79a-4b8f-b97c-3c6d6786eba6",
+    "traceId": "trace_dbcd0fe3-82e7-43a9-8d29-7d733fa3495f",
+    "runId": "workflow_run_84a5f8b7-46bc-44fb-b7c3-39108d131d7c",
+    "kind": "workflow.step.started",
+    "timestamp": "2026-12-30T12:03:23.831Z"
+  },
+  {
+    "id": "evt_dd5c8d65-6f0c-4e65-b480-6ed23ebd18d8",
+    "traceId": "trace_dbcd0fe3-82e7-43a9-8d29-7d733fa3495f",
+    "runId": "workflow_run_84a5f8b7-46bc-44fb-b7c3-39108d131d7c",
+    "kind": "tool.started",
+    "timestamp": "2026-12-30T12:03:23.845Z"
+  },
+  {
+    "id": "evt_1734b5c6-b987-4ad9-a81c-9a007199b059",
+    "traceId": "trace_dbcd0fe3-82e7-43a9-8d29-7d733fa3495f",
+    "runId": "workflow_run_84a5f8b7-46bc-44fb-b7c3-39108d131d7c",
+    "kind": "tool.finished",
+    "timestamp": "2026-12-30T12:03:23.867Z"
+  },
+  {
+    "id": "evt_03f1ef1a-75c6-442e-8eb3-6f716f173a91",
+    "traceId": "trace_dbcd0fe3-82e7-43a9-8d29-7d733fa3495f",
+    "runId": "workflow_run_84a5f8b7-46bc-44fb-b7c3-39108d131d7c",
+    "kind": "workflow.step.finished",
+    "timestamp": "2026-12-30T12:03:23.870Z"
+  },
+  {
+    "id": "evt_993813ca-225a-4f99-9b6f-d8a3cdad6cce",
+    "traceId": "trace_dbcd0fe3-82e7-43a9-8d29-7d733fa3495f",
+    "runId": "workflow_run_84a5f8b7-46bc-44fb-b7c3-39108d131d7c",
+    "kind": "workflow.checkpointed",
+    "timestamp": "2026-12-30T12:03:23.886Z"
+  },
+  {
+    "id": "evt_f05c4ec7-229c-437e-b745-1665423c074d",
+    "traceId": "trace_dbcd0fe3-82e7-43a9-8d29-7d733fa3495f",
+    "runId": "workflow_run_84a5f8b7-46bc-44fb-b7c3-39108d131d7c",
+    "kind": "workflow.step.started",
+    "timestamp": "2026-12-30T12:03:23.923Z"
+  },
+  {
+    "id": "evt_1967a41a-18c0-491a-9ac9-3d6370159079",
+    "traceId": "trace_dbcd0fe3-82e7-43a9-8d29-7d733fa3495f",
+    "runId": "workflow_run_84a5f8b7-46bc-44fb-b7c3-39108d131d7c",
+    "kind": "workflow.step.finished",
+    "timestamp": "2026-12-30T12:03:23.936Z"
+  },
+  {
+    "id": "evt_4bd163b3-1f32-4a96-a41c-27ee846e50cd",
+    "traceId": "trace_dbcd0fe3-82e7-43a9-8d29-7d733fa3495f",
+    "runId": "workflow_run_84a5f8b7-46bc-44fb-b7c3-39108d131d7c",
+    "kind": "workflow.checkpointed",
+    "timestamp": "2026-12-30T12:03:23.948Z"
+  },
+  {
+    "id": "evt_8bced9fa-7447-4592-a757-044e56d33707",
+    "traceId": "trace_dbcd0fe3-82e7-43a9-8d29-7d733fa3495f",
+    "runId": "workflow_run_84a5f8b7-46bc-44fb-b7c3-39108d131d7c",
+    "kind": "workflow.checkpointed",
+    "timestamp": "2026-12-30T12:03:23.976Z"
+  },
+  {
+    "id": "evt_78fcb4e6-9a87-42e9-98dc-74862653ed1c",
+    "traceId": "trace_dbcd0fe3-82e7-43a9-8d29-7d733fa3495f",
+    "runId": "workflow_run_84a5f8b7-46bc-44fb-b7c3-39108d131d7c",
+    "kind": "workflow.finished",
+    "timestamp": "2026-12-30T12:03:24.001Z"
+  }
+]
